@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INVENTION HISTORY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <header>
+    <div class="logo">⚙ INVENTION <span>HISTORY</span></div>
+    <select id="language">
+      <option value="uz">🇺🇿 O‘zbekcha</option>
+      <option value="ru">🇷🇺 Русский</option>
+    </select>
+  </header>
+
+  <main>
+    <section id="homeScreen" class="screen active">
+      <div class="hero">
+        <div class="hero-icon">💡</div>
+        <p class="eyebrow">KNOWLEDGE • HISTORY • TECHNOLOGY</p>
+        <h1>INVENTION<br><span>HISTORY</span></h1>
+        <p id="welcomeText">Texnikalar tarixi va buyuk ixtirolar olamiga sayohat!</p>
+        <div class="hero-stats">
+          <div><strong>05</strong><small>MAVZU</small></div>
+          <div><strong>100</strong><small>SAVOL</small></div>
+          <div><strong>4</strong><small>VARIANT</small></div>
+        </div>
+        <button class="main-btn" id="exploreBtn">MAVZULARNI KO‘RISH →</button>
+      </div>
+    </section>
+
+    <section id="topicsScreen" class="screen">
+      <div class="section-heading">
+        <p class="eyebrow">BILIMLAR OLAMI</p>
+        <h2 id="topicsTitle">Texnikalar tarixi</h2>
+        <p id="topicsSubtitle">O‘rganish uchun mavzuni tanlang</p>
+      </div>
+      <div id="topicGrid" class="topic-grid"></div>
+      <button class="back-btn" id="topicsBack">← ORQAGA</button>
+    </section>
+
+    <section id="infoScreen" class="screen">
+      <div class="info-card">
+        <div class="info-image" id="infoImage">☎️</div>
+        <p class="eyebrow" id="infoEyebrow">TEXNIKA TARIXI</p>
+        <h2 id="infoTitle">Telefon</h2>
+        <div class="info-facts">
+          <div><span id="inventorLabel">Ixtirochi</span><strong id="infoInventor"></strong></div>
+          <div><span id="yearLabel">Yili</span><strong id="infoYear"></strong></div>
+        </div>
+        <p id="infoDescription" class="info-description"></p>
+        <button class="main-btn" id="startTopicBtn">TESTNI BOSHLASH →</button>
+        <button class="back-btn" id="infoBack">← MAVZULARGA</button>
+      </div>
+    </section>
+
+    <section id="quizScreen" class="screen">
+      <div class="quiz-top">
+        <span id="quizTopicName">Telefon</span>
+        <span id="questionCounter">1 / 20</span>
+      </div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+
+      <div class="quiz-stats">
+        <div>⏱ <span id="timer">20</span><small id="timeLabel">VAQT</small></div>
+        <div>⭐ <span id="score">0</span><small id="scoreLabel">BALL</small></div>
+        <div>🏆 <span id="record">0</span><small id="recordLabel">REKORD</small></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-number" id="questionNumber">SAVOL 01</div>
+        <h2 id="questionText">Savol matni</h2>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback"></p>
+      </div>
+      <button class="back-btn" id="quitQuiz">✕ TESTDAN CHIQISH</button>
+    </section>
+
+    <section id="resultScreen" class="screen">
+      <div class="result-card">
+        <div class="result-icon" id="resultIcon">🏆</div>
+        <p class="eyebrow" id="resultEyebrow">TEST YAKUNLANDI</p>
+        <h2 id="resultTitle">Ajoyib!</h2>
+        <div class="final-score"><strong id="finalScore">0</strong><span>/ 20</span></div>
+        <p id="resultMessage"></p>
+        <div class="result-details">
+          <div><strong id="correctCount">0</strong><small id="correctLabel">TO‘G‘RI</small></div>
+          <div><strong id="wrongCount">0</strong><small id="wrongLabel">XATO</small></div>
+          <div><strong id="percent">0%</strong><small id="percentLabel">NATIJA</small></div>
+        </div>
+        <button class="main-btn" id="retryBtn">QAYTA ISHLASH ↻</button>
+        <button class="back-btn" id="resultHomeBtn">BOSH SAHIFA</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>INVENTION HISTORY · TECHNOLOGY THROUGH TIME</footer>
+  <script src="script.js"></script>
+</body>
+</html>
